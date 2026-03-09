@@ -52,7 +52,7 @@ export default function ContactPage() {
             required: true
           }}
           useInvertedBackground={false}
-          imageSrc="http://img.b2bpic.net/free-photo/view-modern-construction-site_23-2151317234.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/view-modern-construction-site_23-2151317234.jpg?_wi=2"
           imageAlt="Équipe FOLLIN BTP au travail"
           mediaAnimation="slide-up"
           mediaPosition="right"
