@@ -55,7 +55,7 @@ export default function PricingPage() {
               ]
             },
             {
-              id: "premium",              title: "Projet Complet",              price: "Sur devis",              period: "/projet",              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-friends-hanging-out-together-suburbs_23-2149085438.jpg",              imageAlt: "Aménagement complet",              button: { text: "Demander un devis", href: "#contact" },
+              id: "premium",              title: "Projet Complet",              price: "Sur devis",              period: "/projet",              imageSrc: "http://img.b2bpic.net/free-photo/full-shot-friends-hanging-out-together-suburbs_23-2149085438.jpg?_wi=2",              imageAlt: "Aménagement complet",              button: { text: "Demander un devis", href: "#contact" },
               features: [
                 "Étude personnalisée du projet",                "Terrassement complet",                "Aménagements multiples possibles",                "Suivi de chantier professionnel",                "Garantie décennale incluse"
               ]
