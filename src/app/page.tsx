@@ -254,7 +254,7 @@ export default function LandingPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/view-modern-construction-site_23-2151317234.jpg"
+          imageSrc="http://img.b2bpic.net/free-photo/view-modern-construction-site_23-2151317234.jpg?_wi=1"
           imageAlt="Paysage professionnel FOLLIN BTP"
           logoText="FOLLIN BTP 91"
           copyrightText="© 2025 FOLLIN BTP 91 | Tous droits réservés"
