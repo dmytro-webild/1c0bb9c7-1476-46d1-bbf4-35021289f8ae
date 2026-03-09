@@ -35,8 +35,7 @@ export default function LandingPage() {
             { name: "Réalisations", id: "projects" },
             { name: "Avis clients", id: "testimonials" },
             { name: "À propos", id: "about" },
-            { name: "Tarifs", id: "/pricing" },
-            { name: "Contact", id: "/contact" }
+            { name: "Tarifs", id: "/pricing" }
           ]}
           button={{
             text: "Demander un devis",            href: "#contact"
@@ -254,7 +253,7 @@ export default function LandingPage() {
 
       <div id="footer" data-section="footer">
         <FooterMedia
-          imageSrc="http://img.b2bpic.net/free-photo/view-modern-construction-site_23-2151317234.jpg?_wi=1"
+          imageSrc="http://img.b2bpic.net/free-photo/view-modern-construction-site_23-2151317234.jpg"
           imageAlt="Paysage professionnel FOLLIN BTP"
           logoText="FOLLIN BTP 91"
           copyrightText="© 2025 FOLLIN BTP 91 | Tous droits réservés"
