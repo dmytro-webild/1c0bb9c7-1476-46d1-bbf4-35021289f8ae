@@ -34,7 +34,8 @@ export default function LandingPage() {
             { name: "Prestations", id: "services" },
             { name: "Réalisations", id: "projects" },
             { name: "Avis clients", id: "testimonials" },
-            { name: "À propos", id: "about" }
+            { name: "À propos", id: "about" },
+            { name: "Tarifs", id: "/pricing" }
           ]}
           button={{
             text: "Demander un devis",            href: "#contact"
