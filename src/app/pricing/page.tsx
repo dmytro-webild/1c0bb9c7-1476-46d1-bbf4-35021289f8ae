@@ -24,11 +24,12 @@ export default function PricingPage() {
           brandName="FOLLIN BTP 91"
           navItems={[
             { name: "Accueil", id: "/" },
-            { name: "Prestations", id: "services" },
-            { name: "Réalisations", id: "projects" },
-            { name: "Avis clients", id: "testimonials" },
-            { name: "À propos", id: "about" },
-            { name: "Tarifs", id: "/pricing" }
+            { name: "Prestations", id: "/#services" },
+            { name: "Réalisations", id: "/#projects" },
+            { name: "Avis clients", id: "/#testimonials" },
+            { name: "À propos", id: "/#about" },
+            { name: "Tarifs", id: "/pricing" },
+            { name: "Contact", id: "/contact" }
           ]}
           button={{
             text: "Demander un devis",            href: "#contact"
@@ -64,7 +65,7 @@ export default function PricingPage() {
           animationType="slide-up"
           textboxLayout="default"
           useInvertedBackground={false}
-          buttons={[{ text: "Contactez-nous pour en savoir plus", href: "#contact" }]}
+          buttons={[{ text: "Contactez-nous pour en savoir plus", href: "/contact" }]}
           buttonAnimation="blur-reveal"
         />
       </div>
@@ -93,7 +94,7 @@ export default function PricingPage() {
             {
               title: "Contact",              items: [
                 { label: "Villejust, Essonne", href: "#" },
-                { label: "Devis gratuit", href: "#contact" },
+                { label: "Devis gratuit", href: "/contact" },
                 { label: "Mentions légales", href: "#" },
                 { label: "Politique de confidentialité", href: "#" }
               ]
